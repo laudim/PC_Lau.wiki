@@ -10,6 +10,6 @@ fake stem + leaves, arduino board, laptop with processing, motor, 3-4 flex senso
 **CALENDAR** <br></br>
 2/22 - work on Arduino + Processing code<br></br>
 2/26 - purchase fake stem + leaves, modify object with flex sensors<br></br>
-2/27 - begin soldering and taping wires to stem
+2/27 - begin soldering and taping wires to stem<br></br>
 3/6 - finished sculpture + code with last minute touch-ups<br></br>
 3/8 - presentation, documentation
