@@ -2,7 +2,7 @@ Inspired by the mimosa pudica "shy plant" from the Philippines:<br></br> ![](htt
 
 <a href="https://ibb.co/eKeW5x"><img src="https://preview.ibb.co/m8bYJH/physcomp_midtermprop.png" alt="physcomp_midtermprop" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'> </a><br />
 
-*EDITED
+*EDITED<br></br>
 For my midterm I'm planning on taking a fake plant stem with 3-4 big leaves and laying it on a table, the stem coming out of a vase. Participants will be invited to touch the leaves, but there are actually FSR sensors embedded within them. If the FSR sensors read a change in value, it will be as if the participant was being too rough with the leaves, and a motor attached to the stem inside the vase will shake the stem back and forth. Through a speaker, Processing will then trigger sounds like growling, hissing or whimpering as if the plant is alive and vocal.
 
 **MATERIALS**<br></br>
