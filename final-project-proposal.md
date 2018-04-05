@@ -4,9 +4,9 @@
 
 **MATERIALS:** fake plants, motors, string lights, cardboard boxes, distance sensor
 
-**CALENDAR:** 4/10:
-4/17:
-4/24:
-5/1:
+**CALENDAR:** 4/10:<br></br>
+4/17:<br></br>
+4/24:<br></br>
+5/1:<br></br>
 
 **SKETCH:**
