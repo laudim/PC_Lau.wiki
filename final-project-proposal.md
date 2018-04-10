@@ -1,13 +1,13 @@
-**CONCEPT:** Serving as closure for my interactive plant exploration this semester, I wanted to create a home for my alien plants which participants can discover/intrude upon. Vines wrapped in string lights will serve as a trail for the participant leading them further into 2-3 large cardboard boxes, cushioned on the inside with cloth material. Crawling through the tunnel, the participant will find at the end a mini-stage of plants with different colored string lights. A hidden speaker will play whispering sounds among light atmospheric music via TouchDesigner. Utilizing my experience with motors from my midterm project, these plants will sense the participant via distance sensor and will turn to face the intruder. Challenges will include taming the distance sensor, using the motor as a puppeteer to spin the plants back and forth, and constructing the life-sized tunnel.
+**CONCEPT:** Serving as closure for my interactive plant exploration this semester, I wanted to create a home for my alien plants which participants can discover/intrude upon. With wire, cardboard and paper mache, I will construct this "womb" as two halves of a large hollow sphere with a head-sized hole on the bottom. Inside, sectioned sacs of translucent white cloth will contain writhing silhouettes of plants backed with LED string lights. The distance sensor positioned near the opening will sense a presence, and two small bluetooth speakers playing light atmospheric music will slowly play overlaying tracks of soft undistinguished whispering. Words like "intruder" will slowly add to the track as the LED string lights begin to flash to ward off the participant. This reimagined terrarium will be the cocoon-like home of mysterious beings who want to remain hidden. Challenges will include taming the distance sensor, using the motor to puppeteer slight plant movement, and affecting LED string lights with possibly a relay module(?).
 
-**RESEARCH:** [animation](https://youtu.be/rH-OTZm0Xtk?t=2m21s), [coraline](http://www.indiewire.com/wp-content/uploads/2016/08/laika_experience-0689.jpg), [coraline2](https://i.pinimg.com/originals/a3/ca/bd/a3cabd6889365dba9da6b563cf127ab8.jpg), [tape tunnel](https://mymodernmet.com/numen-for-use-tape-paris-inside/)
+**RESEARCH:** [pipilotti rist](https://www.nytimes.com/slideshow/2016/10/28/arts/design/pipilotti-rist-pixel-forest/s/28RISTJP4.html), [tezi gabunia](https://mymodernmet.com/tezi-gabunia-put-your-head-into-gallery/), [vaughn bell](https://www.vaughnbell.net/metropolis.html)
 
-**MATERIALS:** fake plants (vines), motor, fishing line, string lights, 2-3 large cardboard boxes, distance sensor, spring hamper or cloth, speaker
+**MATERIALS:** wire, cardboard, paper mache materials, distance sensor, fake plants (vines), 2-3 motors, fishing line, LED string lights, relay module(?), white cloth, 1-2 mini bluetooth speakers
 
-**CALENDAR:**<br></br> 4/10: Work on sensor/motor code, TouchDesigner triggers audio file <br></br>
-4/17: Beginning construction of tunnel and plants<br></br>
+**CALENDAR:**<br></br> 4/10: Work on sensor/motor/LED code, TouchDesigner triggers audio file <br></br>
+4/17: Beginning construction of womb with plants<br></br>
 4/24: Construction near completion, code working<br></br>
-5/1: Troubleshooting code and tunnel, preview ready<br></br>
+5/1: Troubleshooting code and womb, preview ready<br></br>
 5/8: Project presentation
 
-<a href="https://ibb.co/daXtGc"><img src="https://preview.ibb.co/dUYdhH/physcompfinalsketch.png" alt="physcompfinalsketch" border="0"></a><br /><br />
+<a href="https://ibb.co/e0D1Bc"><img src="https://preview.ibb.co/fYoZWc/finalproposal2.png" alt="finalproposal2" border="0"></a>
